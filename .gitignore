@@ -1,0 +1,8 @@
+data/
+datasets/
+runs/
+*.mp4
+*.avi
+*.pt
+!best.pt
+__pycache__/
